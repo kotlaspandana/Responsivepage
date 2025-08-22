@@ -1,0 +1,95 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fdfb;
+      color: #063b39;
+    }
+    header {
+      background: #1b7a6a;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .timeline {
+      font-size: 14px;
+      font-weight: bold;
+      color: #1b7a6a;
+      text-align: right;
+      margin: 10px 20px;
+    }
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .objective, .steps {
+      margin-bottom: 20px;
+    }
+    .objective h2, .steps h2 {
+      font-size: 20px;
+      color: #125c55;
+    }
+    .step {
+      margin: 15px 0;
+      background: #e9fdf8;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, background 0.3s;
+      cursor: pointer;
+      padding: 15px;
+    }
+    .step:hover {
+      transform: scale(1.02);
+      background: #d1f5ed;
+    }
+    .step-content {
+      display: none;
+      margin-top: 10px;
+      font-size: 15px;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      color: #7e4522;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+      margin-top: 40px;
+    }
+    button {
+      background: #1b7a6a;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #145a4f;
+    }
+    #joke {
+      margin-top: 15px;
+      padding: 10px;
+      background: #f0fff6;
+      border-left: 5px solid #1b7a6a;
+      border-radius: 5px;
+    }
+    /* Responsive */
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 22px;
+      }
+      .container {
+        padding: 10px;
+      }
+      .step {
+        font-size: 14px;
+      }
+    }
